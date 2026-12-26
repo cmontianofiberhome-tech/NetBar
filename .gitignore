@@ -1,0 +1,12 @@
+/build/
+/bin/
+/obj/
+/.vs/
+*.exe
+*.pdb
+*.bak
+*.user
+*.log
+settings.json
+usage.json
+tests.json
