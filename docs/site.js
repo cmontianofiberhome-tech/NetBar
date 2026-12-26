@@ -19,3 +19,12 @@ buttons.forEach((button, index) => {
   });
 });
 controls.hidden = false;
+const toggle = document.getElementById('toggle');
+const dashboard = document.getElementById('dashboard');
+toggle.disabled = false;
+document.getElementById('hint').hidden = false;
+toggle.addEventListener('click', () => {
+  const open = toggle.getAttribute('aria-expanded') !== 'true';
+  toggle.setAttribute('aria-expanded', String(open));
+  dashboard.setAttribute('aria-hidden', String(!open));
+});

@@ -6,8 +6,9 @@
   <title>NetBar | Free Internet Speed Meter for the Windows 11 Taskbar</title>
   <meta name="description" content="Show live download and upload speeds on the Windows 11 taskbar. Preview four NetBar layouts, explore daily data usage and ping, and download the free portable EXE.">
   <link rel="canonical" href="https://cmontianofiberhome-tech.github.io/NetBar/">
-  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css">
+  <meta name="theme-color" content="#0b1119">
+  <link rel="icon" href="images/mark.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css?v=2">
   <meta property="og:type" content="website">
   <meta property="og:title" content="NetBar | Internet speed on your Windows 11 taskbar">
   <meta property="og:description" content="See live network speeds, daily usage and connection quality. Free portable app for Windows 11 x64.">
@@ -24,7 +25,7 @@
    "screenshot":"https://cmontianofiberhome-tech.github.io/NetBar/images/dashboard.png",
    "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
   </script>
-  <script defer src="site.js"></script>
+  <script defer src="site.js?v=2"></script>
 </head>
 <body id="top">
   <svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
@@ -34,32 +35,43 @@
   </svg>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a class="brand" href="#top"><img src="images/mark.svg" width="36" height="36" alt="">NetBar</a>
+    <a class="brand" href="#top"><img src="images/mark.svg?v=2" width="36" height="36" alt="">NetBar</a>
     <nav aria-label="Main"><a href="#features">Features</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></nav>
     <a class="source" href="https://github.com/cmontianofiberhome-tech/NetBar">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="title">
       <div class="intro">
-        <p class="platform"><svg aria-hidden="true"><use href="#win"/></svg> Windows 11 x64</p>
-        <h1 id="title">Internet speed<br>on your <span>taskbar.</span></h1>
-        <p class="lead">NetBar shows live download and upload speeds beside your clock. Click once to see daily data usage and connection quality.</p>
+        <p class="platform"><svg aria-hidden="true"><use href="#win"/></svg> Windows 11 &nbsp; / &nbsp; Free &amp; portable</p>
+        <h1 id="title">Internet speed<br><span>on your taskbar.</span></h1>
+        <p class="lead">See live <strong>download</strong> and <strong>upload</strong> speeds beside your clock. Click NetBar to check daily data usage, ping and packet loss without leaving your work.</p>
         <div class="actions">
-          <a class="primary" href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe"><svg aria-hidden="true"><use href="#download"/></svg> Download NetBar.exe</a>
-          <a class="textlink" href="#setup">How to install</a>
+          <a class="primary" href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe"><svg aria-hidden="true"><use href="#download"/></svg> Download for Windows</a>
+          <a class="guide" href="#setup">Setup guide <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7" stroke="currentColor" fill="none" stroke-width="2"/></svg></a>
         </div>
-        <p class="note">Free &middot; Portable &middot; No account required</p>
-        <p class="notice">Unsigned EXE. Windows may show a warning. <a href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe.sha256">SHA-256 checksum</a></p>
+        <p class="notice">Unsigned x64 EXE &middot; Windows may show a warning &middot; <a href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe.sha256">Checksum</a></p>
       </div>
       <figure class="preview">
         <div class="desktop">
-          <div class="panel"><img src="images/dashboard.png" width="390" height="670" fetchpriority="high" alt="NetBar sample traffic graph showing 125.4 Mbps download and 12.8 Mbps upload"></div>
-          <div class="taskbar" aria-hidden="true">
-            <svg class="start"><use href="#win"/></svg>
-            <svg class="search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-            <div class="meter"><img id="reading" src="images/taskbar.png" alt="" width="1464" height="208"></div>
-            <svg class="tray" viewBox="0 0 78 24" stroke="currentColor" fill="none" stroke-width="1.7"><path d="m3 14 6-6 6 6M25 9q10-10 20 0M28 12q7-7 14 0m-11 3q4-4 8 0m-5 3h2M55 9h4l6-5v16l-6-5h-4zm14-1q4 4 0 8m3-11q7 7 0 14"/></svg>
-            <span class="clock">10:26 AM</span>
+          <svg class="waves" aria-hidden="true" viewBox="0 0 660 600" fill="none">
+            <defs>
+              <linearGradient id="spectrum"><stop stop-color="#68ebc6" stop-opacity="0"/><stop offset=".2" stop-color="#68ebc6" stop-opacity=".6"/><stop offset=".8" stop-color="#70b5ff" stop-opacity=".58"/><stop offset="1" stop-color="#70b5ff" stop-opacity="0"/></linearGradient>
+              <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#8bbfff" opacity=".2"/></pattern>
+              <radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+              <mask id="halo"><rect width="660" height="600" fill="url(#fade)"/></mask>
+              <path id="curve" d="M0 204C141 228 158 -125 311 149S472 519 660 72"/>
+              <g id="bundle"><use href="#curve"/><use href="#curve" y="6"/><use href="#curve" y="12"/><use href="#curve" y="18"/><use href="#curve" y="24"/><use href="#curve" y="30"/></g>
+            </defs>
+            <rect width="660" height="600" fill="url(#grid)" mask="url(#halo)"/>
+            <g stroke="url(#spectrum)" stroke-width="1.1">
+              <use href="#bundle"/><use href="#bundle" y="36"/><use href="#bundle" y="72"/><use href="#bundle" y="108"/><use href="#bundle" y="144"/><use href="#bundle" y="180"/>
+            </g>
+          </svg>
+          <div class="panel" id="dashboard"><img src="images/dashboard.png" width="390" height="670" fetchpriority="high" alt="NetBar sample dashboard showing a speed graph, daily data usage and connection quality"></div>
+          <div class="taskbar">
+            <button id="toggle" type="button" aria-label="Toggle dashboard preview" aria-controls="dashboard" aria-expanded="true" disabled><span class="meter"><img id="reading" src="images/taskbar.png" alt="" width="1464" height="208"></span></button>
+            <svg class="tray" aria-hidden="true" viewBox="0 0 78 24" stroke="currentColor" fill="none" stroke-width="1.7"><path d="m3 14 6-6 6 6M25 9q10-10 20 0M28 12q7-7 14 0m-11 3q4-4 8 0m-5 3h2M55 9h4l6-5v16l-6-5h-4zm14-1q4 4 0 8m3-11q7 7 0 14"/></svg>
+            <span class="clock" aria-hidden="true">10:26 AM</span>
           </div>
         </div>
         <figcaption>
@@ -70,27 +82,33 @@
             <button type="button" aria-pressed="false">Bars</button>
           </div>
           <noscript><img class="allstyles" src="images/taskbar.png" alt="Stacked, Inline, Compact and Bars styles"></noscript>
-          <span id="caption" aria-live="polite">Stacked shows both speeds on separate lines.</span> Sample readings.
+          <span id="caption" aria-live="polite" class="sr">Stacked shows both speeds on separate lines.</span>Sample data<span id="hint" hidden> &middot; Click the taskbar widget to toggle the dashboard</span>
         </figcaption>
       </figure>
     </section>
     <section class="wrap divided" id="features" aria-labelledby="feature-title">
-      <div class="section-head"><h2 id="feature-title">Inside NetBar</h2><p>Click the taskbar readout to open the dashboard. Choose Settings to change how the widget fits your desktop.</p></div>
+      <h2 id="feature-title">What you can track</h2>
       <div class="showcase">
         <article>
-          <div class="shot"><img src="images/dashboard.png" width="390" height="670" loading="lazy" alt="Dashboard with a 60-second speed graph, daily data usage and ping results using sample traffic"></div>
-          <h3>Track data usage</h3>
-          <p>Hover over the last minute of traffic, or compare today with the past 7 or 30 days. Check ping, jitter and packet loss to see how steady your connection is.</p>
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M9 4v23m-6-6 6 6 6-6m8 6V4m-6 6 6-6 6 6"/></svg>
+          <h3>Live network speed</h3>
+          <p>Watch traffic in both directions. Choose a stacked, inline, compact or bar layout, then adjust colors, text size, spacing and transparency.</p>
+          <a class="settings" href="images/settings.png">View widget settings <svg aria-hidden="true"><use href="#external"/></svg></a>
         </article>
         <article>
-          <div class="shot"><img src="images/settings.png" width="390" height="666" loading="lazy" alt="Widget settings for text size and spacing, colors, transparency and taskbar position"></div>
-          <h3>Make it fit</h3>
-          <p>Choose a layout, adjust the text size and spacing, or pick separate colors for each speed. Preview the background transparency and position before applying changes.</p>
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 4v23h24M8 21l6-6 6 4 8-8M8 15l6-7 6 4 7-7"/></svg>
+          <h3>Data usage over time</h3>
+          <p>Hover over the last minute of traffic to see individual readings. Compare download and upload totals for today, the last 7 days or the last 30 days.</p>
+        </article>
+        <article>
+          <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M3 16h6l4-11 6 22 4-11h6"/></svg>
+          <h3>Connection quality</h3>
+          <p>Check ping, jitter and packet loss for your router and Cloudflare. Run an optional speed test in your browser and save the results for later.</p>
         </article>
       </div>
     </section>
     <section class="wrap divided two" id="setup" aria-labelledby="setup-title">
-      <div><h2 id="setup-title">Get started</h2><p>Windows 11 x64. No installer needed.</p>
+      <div><h2 id="setup-title">Set up NetBar</h2><p>Windows 11 x64. No installer or account needed.</p>
         <a class="textlink" href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest">Latest release and checksum <svg aria-hidden="true"><use href="#external"/></svg></a>
       </div>
       <ol>
@@ -111,7 +129,7 @@
     </section>
   </main>
   <footer class="wrap divided">
-    <a class="brand" href="#top"><img src="images/mark.svg" width="32" height="32" alt="">NetBar</a>
+    <a class="brand" href="#top"><img src="images/mark.svg?v=2" width="32" height="32" alt="">NetBar</a>
     <a href="https://github.com/cmontianofiberhome-tech/NetBar">Source code</a>
     <a href="https://github.com/cmontianofiberhome-tech/NetBar/releases">Releases</a>
     <a href="https://github.com/cmontianofiberhome-tech/NetBar/issues">Report an issue</a>
