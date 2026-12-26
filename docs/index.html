@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NetBar | Free Internet Speed Meter for the Windows 11 Taskbar</title>
+  <meta name="description" content="Show live download and upload speeds on the Windows 11 taskbar. Preview four NetBar layouts, explore daily data usage and ping, and download the free portable EXE.">
+  <link rel="canonical" href="https://cmontianofiberhome-tech.github.io/NetBar/">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NetBar | Internet speed on your Windows 11 taskbar">
+  <meta property="og:description" content="See live network speeds, daily usage and connection quality. Free portable app for Windows 11 x64.">
+  <meta property="og:url" content="https://cmontianofiberhome-tech.github.io/NetBar/">
+  <meta property="og:image" content="https://cmontianofiberhome-tech.github.io/NetBar/images/taskbar.png">
+  <meta property="og:image:alt" content="NetBar taskbar layouts: Stacked, Inline, Compact and Bars">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"NetBar",
+   "url":"https://cmontianofiberhome-tech.github.io/NetBar/",
+   "operatingSystem":"Windows 11 x64","applicationCategory":"UtilitiesApplication",
+   "description":"A taskbar internet speed meter with live upload and download rates, data usage history and connection quality monitoring.",
+   "downloadUrl":"https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe",
+   "screenshot":"https://cmontianofiberhome-tech.github.io/NetBar/images/dashboard.png",
+   "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="images/mark.svg" width="36" height="36" alt="">NetBar</a>
+    <nav aria-label="Main"><a href="#features">Features</a><a href="#setup">Setup</a><a href="#faq">FAQ</a></nav>
+    <a class="source" href="https://github.com/cmontianofiberhome-tech/NetBar">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="intro">
+        <p class="platform"><svg aria-hidden="true"><use href="#win"/></svg> Windows 11 x64</p>
+        <h1 id="title">Internet speed<br>on your <span>taskbar.</span></h1>
+        <p class="lead">NetBar shows live download and upload speeds beside your clock. Click once to see daily data usage and connection quality.</p>
+        <div class="actions">
+          <a class="primary" href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe"><svg aria-hidden="true"><use href="#download"/></svg> Download NetBar.exe</a>
+          <a class="textlink" href="#setup">How to install</a>
+        </div>
+        <p class="note">Free &middot; Portable &middot; No account required</p>
+        <p class="notice">Unsigned EXE. Windows may show a warning. <a href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe.sha256">SHA-256 checksum</a></p>
+      </div>
+      <figure class="preview">
+        <div class="desktop">
+          <div class="panel"><img src="images/dashboard.png" width="390" height="670" fetchpriority="high" alt="NetBar sample traffic graph showing 125.4 Mbps download and 12.8 Mbps upload"></div>
+          <div class="taskbar" aria-hidden="true">
+            <svg class="start"><use href="#win"/></svg>
+            <svg class="search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <div class="meter"><img id="reading" src="images/taskbar.png" alt="" width="1464" height="208"></div>
+            <svg class="tray" viewBox="0 0 78 24" stroke="currentColor" fill="none" stroke-width="1.7"><path d="m3 14 6-6 6 6M25 9q10-10 20 0M28 12q7-7 14 0m-11 3q4-4 8 0m-5 3h2M55 9h4l6-5v16l-6-5h-4zm14-1q4 4 0 8m3-11q7 7 0 14"/></svg>
+            <span class="clock">10:26 AM</span>
+          </div>
+        </div>
+        <figcaption>
+          <div id="layouts" role="group" aria-label="Preview a taskbar layout" hidden>
+            <button type="button" aria-pressed="true">Stacked</button>
+            <button type="button" aria-pressed="false">Inline</button>
+            <button type="button" aria-pressed="false">Compact</button>
+            <button type="button" aria-pressed="false">Bars</button>
+          </div>
+          <noscript><img class="allstyles" src="images/taskbar.png" alt="Stacked, Inline, Compact and Bars styles"></noscript>
+          <span id="caption" aria-live="polite">Stacked shows both speeds on separate lines.</span> Sample readings.
+        </figcaption>
+      </figure>
+    </section>
+    <section class="wrap divided" id="features" aria-labelledby="feature-title">
+      <div class="section-head"><h2 id="feature-title">Inside NetBar</h2><p>Click the taskbar readout to open the dashboard. Choose Settings to change how the widget fits your desktop.</p></div>
+      <div class="showcase">
+        <article>
+          <div class="shot"><img src="images/dashboard.png" width="390" height="670" loading="lazy" alt="Dashboard with a 60-second speed graph, daily data usage and ping results using sample traffic"></div>
+          <h3>Track data usage</h3>
+          <p>Hover over the last minute of traffic, or compare today with the past 7 or 30 days. Check ping, jitter and packet loss to see how steady your connection is.</p>
+        </article>
+        <article>
+          <div class="shot"><img src="images/settings.png" width="390" height="666" loading="lazy" alt="Widget settings for text size and spacing, colors, transparency and taskbar position"></div>
+          <h3>Make it fit</h3>
+          <p>Choose a layout, adjust the text size and spacing, or pick separate colors for each speed. Preview the background transparency and position before applying changes.</p>
+        </article>
+      </div>
+    </section>
+    <section class="wrap divided two" id="setup" aria-labelledby="setup-title">
+      <div><h2 id="setup-title">Get started</h2><p>Windows 11 x64. No installer needed.</p>
+        <a class="textlink" href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest">Latest release and checksum <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+      <ol>
+        <li><h3>Download the EXE</h3><p>Keep <a href="https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe">NetBar.exe</a> in a folder you plan to keep. The app is unsigned. To check the file before running it, compare the SHA-256 on GitHub with the output of this PowerShell command in that folder:</p><code>Get-FileHash .\NetBar.exe -Algorithm SHA256</code></li>
+        <li><h3>Run NetBar</h3><p>Double-click NetBar.exe. If the taskbar is full, look in the notification area, including the hidden icons menu.</p></li>
+        <li><h3>Choose your layout</h3><p>Click the speeds, open <strong>Settings</strong>, then select <strong>Apply</strong> to save your changes.</p></li>
+      </ol>
+    </section>
+    <section class="wrap divided two" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Common questions</h2>
+      <div>
+        <details><summary>Why is my speed lower than my internet plan?</summary><p>NetBar measures traffic on your PC right now, not the maximum capacity of your connection. An idle PC can show zero. Ethernet and Wi-Fi transfers on your local network count too.</p></details>
+        <details><summary>Can I run a speed test?</summary><p>Yes. Choose <strong>Run Speed Test</strong> to open Cloudflare in your browser. The test can use up to 200 MB and Cloudflare receives your public IP. Enter the results manually using <strong>Save result</strong>.</p></details>
+        <details><summary>How do I start NetBar with Windows?</summary><p>Press <kbd>Win</kbd> + <kbd>R</kbd>, enter <code>shell:startup</code> and place a shortcut to NetBar.exe there. For a silent start, add a space and <code>--startup</code> after the quoted file path in the shortcut&rsquo;s Target field.</p></details>
+        <details><summary>What data does NetBar collect?</summary><p>Usage totals, settings and saved tests stay in <code>%LOCALAPPDATA%\NetBar</code>. NetBar reads adapter counters, not browsing history or packet contents. It checks connection quality by pinging your router or Cloudflare about every five seconds while connected.</p></details>
+        <details><summary>How do I remove the portable app?</summary><p>Quit NetBar from its tray menu, remove any startup shortcut you created and delete NetBar.exe. Your local history stays on the PC. If you installed from source, follow the <a href="https://github.com/cmontianofiberhome-tech/NetBar#remove-a-script-installation">script removal steps</a>.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap divided">
+    <a class="brand" href="#top"><img src="images/mark.svg" width="32" height="32" alt="">NetBar</a>
+    <a href="https://github.com/cmontianofiberhome-tech/NetBar">Source code</a>
+    <a href="https://github.com/cmontianofiberhome-tech/NetBar/releases">Releases</a>
+    <a href="https://github.com/cmontianofiberhome-tech/NetBar/issues">Report an issue</a>
+  </footer>
+</body>
+</html>

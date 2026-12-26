@@ -1,10 +1,12 @@
-# NetBar
+# NetBar: Internet Speed Meter for the Windows 11 Taskbar
 
-See live download and upload speeds on your Windows 11 taskbar. Click the widget to check usage, connection quality and saved speed tests.
+NetBar is a free network speed monitor for Windows 11 x64. See live download and upload speeds beside your taskbar icons, then click to check daily data usage, ping, jitter and packet loss. The portable EXE runs without an installer or account.
+
+**[Preview all four taskbar layouts](https://cmontianofiberhome-tech.github.io/NetBar/)** | [Setup guide](https://cmontianofiberhome-tech.github.io/NetBar/#setup) | [Frequently asked questions](https://cmontianofiberhome-tech.github.io/NetBar/#faq)
 
 **[Download NetBar.exe for Windows 11 x64](https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe)** &nbsp; · &nbsp; [SHA-256 checksum](https://github.com/cmontianofiberhome-tech/NetBar/releases/latest/download/NetBar.exe.sha256) &nbsp; · &nbsp; [All releases](https://github.com/cmontianofiberhome-tech/NetBar/releases)
 
-## On the taskbar
+## Windows 11 taskbar widget styles
 
 ![NetBar in Stacked, Inline, Compact and Bars layouts](docs/images/taskbar.png)
 
@@ -16,7 +18,7 @@ See live download and upload speeds on your Windows 11 taskbar. Click the widget
 
 The screenshots show the NetBar interface with sample readings. The left and right placement options use available space around taskbar controls.
 
-## Quick start
+## How to show internet speed on the Windows 11 taskbar
 
 1. Download **NetBar.exe** and put it in a folder you plan to keep. The build is unsigned, so Windows may show a publisher warning. You can compare the file hash with the checksum above using `Get-FileHash .\NetBar.exe -Algorithm SHA256` in PowerShell.
 2. Run **NetBar.exe**. A console, account and browser extension are not required. If there is no space beside the taskbar buttons, open NetBar from the notification area.
@@ -35,6 +37,10 @@ To remove the standalone version, quit NetBar from its tray menu, remove any sho
 - **Text spacing** adjusts the distance between the two readings from -8 to +8 logical pixels. Zero restores the original spacing. It moves the rows vertically or the Inline columns horizontally. The available height limits spacing at large fonts. **Taskbar spacing** separately controls the gap to neighboring apps.
 - A router or Cloudflare ping is attempted every five seconds while connected. The last minute of results is kept in memory. Jitter is the mean absolute difference between consecutive replies. A timeout is a missed reply, not proof that your Internet is out.
 - **Run Speed Test** opens Cloudflare in your browser only on request. The service receives your public IP and may use up to 200 MB. Use **Save result** to enter the readings manually. Select a row in **History** to edit it. Test traffic is counted once by Windows. Typing a result does not affect traffic totals.
+
+## Live network speed vs. a speed test
+
+The taskbar shows **current traffic**, not the maximum speed of your internet plan. A quiet connection can show 0 Mbps even when it is working normally. To measure available bandwidth, click **Run Speed Test** in the dashboard. The optional test opens in your browser.
 
 ## Measurement and privacy
 

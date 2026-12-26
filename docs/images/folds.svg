@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <linearGradient id="sky" x2=".2" y2="1">
+      <stop stop-color="#c2dbff"/><stop offset="1" stop-color="#709fff"/>
+    </linearGradient>
+    <linearGradient id="crest" x1=".1" x2=".8" y1=".2" y2=".7">
+      <stop stop-color="#83bcff"/><stop offset=".38" stop-color="#4389ff"/><stop offset=".7" stop-color="#0030c8"/><stop offset="1" stop-color="#0a176c"/>
+    </linearGradient>
+    <linearGradient id="turn" x1=".45" y1=".04" x2=".64" y2=".92">
+      <stop stop-color="#9bdcff"/><stop offset=".19" stop-color="#589cff"/><stop offset=".53" stop-color="#125bff"/><stop offset=".85" stop-color="#002fa7"/><stop offset="1" stop-color="#071255"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1=".6" x2="1" y2=".4">
+      <stop stop-color="#002692"/><stop offset=".32" stop-color="#0c54fd"/><stop offset=".58" stop-color="#519cff"/><stop offset=".81" stop-color="#b4e7ff"/><stop offset="1" stop-color="#256bff"/>
+    </linearGradient>
+    <linearGradient id="lip" x1=".4" x2=".55" y1=".15" y2="1">
+      <stop stop-color="#72c1ff"/><stop offset=".19" stop-color="#367aff"/><stop offset=".64" stop-color="#0031c5"/><stop offset="1" stop-color="#000f66"/>
+    </linearGradient>
+    <path id="fold" d="M-70 550C-18 163 169 190 242 74S466 -69 537 51C663 266 768 43 865 124V620H-70Z"/>
+    <path id="curl" d="M-50 540C-6 258 270 382 443 174S678 -31 817 7V620H-50Z"/>
+    <path id="edge" d="M-50 540C96 293 411 568 604 300Q719 141 818 171V570H-50Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h760v500H0z"/>
+  <use href="#fold" transform="translate(-135 -60)" fill="url(#crest)"/>
+  <use href="#fold" transform="translate(-99 -38)" fill="url(#turn)"/>
+  <use href="#fold" transform="translate(-60 -15)" fill="url(#turn)"/>
+  <use href="#fold" fill="url(#crest)"/>
+  <use href="#fold" transform="translate(36 33)" fill="url(#turn)"/>
+  <use href="#curl" transform="translate(-41 -58)" fill="url(#face)"/>
+  <use href="#curl" transform="translate(-25 -16)" fill="url(#turn)"/>
+  <use href="#curl" transform="translate(-9 20)" fill="url(#turn)"/>
+  <use href="#curl" transform="translate(0 55)" fill="url(#crest)"/>
+  <use href="#curl" transform="translate(5 86)" fill="url(#face)"/>
+  <use href="#edge" transform="translate(-124 -48)" fill="url(#lip)"/>
+  <use href="#edge" transform="translate(-66 -16)" fill="url(#lip)"/>
+  <use href="#edge" fill="url(#lip)"/>
+</svg>
